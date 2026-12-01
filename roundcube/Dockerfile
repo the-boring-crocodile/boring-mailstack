@@ -11,7 +11,7 @@ ARG ROUNDCUBE_IMAGE=roundcube/roundcubemail:1.7.4-apache@sha256:1162705d5fa6514e
 # Roundcube login; DAV cache options documented; optional folder-info cache
 # (dav_cache_folder_info); optional copies of iTip messages in Sent
 # (calendar_itip_save_sent). local-*: ours only (German label for 6).
-FROM alpine/git:v2.54.0@sha256:e8ceedc73bd80992ae8d58a7d24c58b8322146c354f1d2e81a97db4452068ec0 AS kolab
+FROM alpine/git:v2.54.0@sha256:6a1fdb962814ca11508ca8d1bab94375b5b7ac4e4a9a40981c29fc32c02f095d AS kolab
 COPY patches/kolab/ /patches/
 RUN git clone -q --filter=blob:none https://git.kolab.org/source/roundcubemail-plugins-kolab.git /k \
  && git -C /k checkout -q df6f30f6515f8246defccabf2d4f66412df860da \
