@@ -30,7 +30,7 @@
 services:
   demo-provider:
     # GreenMail standalone, pinned by digest.
-    image: greenmail/standalone@sha256:309ba544ea482e5d4265d09921cdab07c8dad2cc4481d715c9b8ff5d3f0a149f
+    image: greenmail/standalone@sha256:9828726bf37261e8db743800b618ec3838717ba449ed8fcea19f4f4edd47e1c1
     environment:
       GREENMAIL_OPTS: >-
         -Dgreenmail.setup.test.imaps
