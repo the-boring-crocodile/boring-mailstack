@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ccdc7374f29e100b330f3467ef533610",
+    "content-hash": "c554b58f83f47e70db1d4906408e3e21",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -641,11 +641,17 @@
         },
         {
             "name": "kolab/net_ldap3",
-            "version": "v1.1.5",
+            "version": "v1.1.6",
             "source": {
                 "type": "git",
-                "url": "https://git.kolab.org/diffusion/PNL/php-net_ldap3.git",
-                "reference": "5a319cf437d75aad564ce7fd076cc5423722868b"
+                "url": "https://github.com/kolab-groupware/net_ldap3.git",
+                "reference": "998b91a230efb1e0abee46fc3a5ad9370976e8da"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/kolab-groupware/net_ldap3/zipball/998b91a230efb1e0abee46fc3a5ad9370976e8da",
+                "reference": "998b91a230efb1e0abee46fc3a5ad9370976e8da",
+                "shasum": ""
             },
             "require": {
                 "pear/net_ldap2": ">=2.0.12",
@@ -685,20 +691,24 @@
                 "ldap",
                 "vlv"
             ],
-            "time": "2023-06-07T08:32:15+00:00"
+            "support": {
+                "issues": "https://github.com/kolab-groupware/net_ldap3/issues",
+                "source": "https://github.com/kolab-groupware/net_ldap3/tree/v1.1.6"
+            },
+            "time": "2025-04-05T14:34:05+00:00"
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.4",
+            "version": "2.12.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "40821b7606d8d946bac57dbd2290076c722e3a65"
+                "reference": "1cefa9bbe9a6776f00e7bfdd850ebbac6c8b6ab9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/40821b7606d8d946bac57dbd2290076c722e3a65",
-                "reference": "40821b7606d8d946bac57dbd2290076c722e3a65",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/1cefa9bbe9a6776f00e7bfdd850ebbac6c8b6ab9",
+                "reference": "1cefa9bbe9a6776f00e7bfdd850ebbac6c8b6ab9",
                 "shasum": ""
             },
             "require": {
@@ -735,7 +745,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.11-dev"
+                    "dev-main": "2.13-dev"
                 }
             },
             "autoload": {
@@ -786,13 +796,9 @@
                 {
                     "url": "https://github.com/colinodell",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/league/commonmark",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-10-17T19:59:50+00:00"
+            "time": "2026-12-29T05:16:52+00:00"
         },
         {
             "name": "league/config",
@@ -1179,16 +1185,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.12.0",
+            "version": "2.15.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/15e16663bd6f512352209d0e3a789c0a691c0d9b",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/22508b6c6e2c2755476053289eb98a7241717519",
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519",
                 "shasum": ""
             },
             "require": {
@@ -1241,22 +1247,22 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.12.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.15.1"
             },
-            "time": "2026-10-25T08:57:58+00:00"
+            "time": "2026-12-28T19:30:37+00:00"
         },
         {
             "name": "mlocati/ip-lib",
-            "version": "1.22.1",
+            "version": "1.22.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mlocati/ip-lib.git",
-                "reference": "f096c0e9ec8bd4691ee45394cfb77c97c6bba272"
+                "reference": "15e7e8f5730612b46044029e688469aec2bd5718"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mlocati/ip-lib/zipball/f096c0e9ec8bd4691ee45394cfb77c97c6bba272",
-                "reference": "f096c0e9ec8bd4691ee45394cfb77c97c6bba272",
+                "url": "https://api.github.com/repos/mlocati/ip-lib/zipball/15e7e8f5730612b46044029e688469aec2bd5718",
+                "reference": "15e7e8f5730612b46044029e688469aec2bd5718",
                 "shasum": ""
             },
             "require": {
@@ -1302,7 +1308,7 @@
             ],
             "support": {
                 "issues": "https://github.com/mlocati/ip-lib/issues",
-                "source": "https://github.com/mlocati/ip-lib/tree/1.22.1"
+                "source": "https://github.com/mlocati/ip-lib/tree/1.22.3"
             },
             "funding": [
                 {
@@ -1314,7 +1320,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-09-17T09:24:44+00:00"
+            "time": "2026-11-27T15:38:43+00:00"
         },
         {
             "name": "mstilkerich/carddavclient",
@@ -1462,20 +1468,20 @@
         },
         {
             "name": "nette/utils",
-            "version": "v4.0.11",
+            "version": "v4.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/utils.git",
-                "reference": "c9958d457077885860569245ffbf66f8131f36cb"
+                "reference": "08d394957db169a7295fcd455f63af200721610d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/utils/zipball/c9958d457077885860569245ffbf66f8131f36cb",
-                "reference": "c9958d457077885860569245ffbf66f8131f36cb",
+                "url": "https://api.github.com/repos/nette/utils/zipball/08d394957db169a7295fcd455f63af200721610d",
+                "reference": "08d394957db169a7295fcd455f63af200721610d",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.6"
+                "php": "8.2 - 8.6"
             },
             "conflict": {
                 "nette/finder": "<3",
@@ -1483,13 +1489,15 @@
             },
             "require-dev": {
                 "jetbrains/phpstorm-attributes": "^1.2",
+                "nette/phpstan-rules": "^1.0",
                 "nette/tester": "^2.5",
-                "phpstan/phpstan-nette": "^2.0@stable",
+                "phpstan/extension-installer": "^1.4@stable",
+                "phpstan/phpstan": "^2.1@stable",
                 "tracy/tracy": "^2.9"
             },
             "suggest": {
                 "ext-gd": "to use Image",
-                "ext-iconv": "to use Strings::webalize(), toAscii(), chr() and reverse()",
+                "ext-iconv": "to use Strings::chr(), ord() and reverse()",
                 "ext-intl": "to use Strings::webalize(), toAscii(), normalize() and compare()",
                 "ext-json": "to use Nette\\Utils\\Json",
                 "ext-mbstring": "to use Strings::lower() etc...",
@@ -1498,7 +1506,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "4.0-dev"
+                    "dev-master": "4.1-dev"
                 }
             },
             "autoload": {
@@ -1519,35 +1527,28 @@
                 {
                     "name": "David Grudl",
                     "homepage": "https://davidgrudl.com"
-                },
-                {
-                    "name": "Nette Community",
-                    "homepage": "https://nette.org/contributors"
                 }
             ],
-            "description": "🛠  Nette Utils: lightweight utilities for string & array manipulation, image handling, safe JSON encoding/decoding, validation, slug or strong password generating etc.",
-            "homepage": "https://nette.org",
+            "description": "🛠 Nette Utils: small, well-tested helpers you would otherwise write yourself. Strings and arrays with UTF-8 in mind, safe JSON, images, validators, the file system and more.",
+            "homepage": "https://doc.nette.org/utils",
             "keywords": [
-                "array",
-                "core",
-                "datetime",
+                "arrays",
+                "filesystem",
+                "helpers",
                 "images",
                 "json",
                 "nette",
-                "paginator",
-                "password",
-                "slugify",
-                "string",
-                "unicode",
+                "slug",
+                "strings",
                 "utf-8",
-                "utility",
+                "utilities",
                 "validation"
             ],
             "support": {
                 "issues": "https://github.com/nette/utils/issues",
-                "source": "https://github.com/nette/utils/tree/v4.0.11"
+                "source": "https://github.com/nette/utils/tree/v4.1.7"
             },
-            "time": "2026-10-21T16:50:30+00:00"
+            "time": "2026-12-26T19:58:23+00:00"
         },
         {
             "name": "nicofrand/roundav",
@@ -1827,21 +1828,24 @@
         },
         {
             "name": "pear/mail_mime",
-            "version": "1.10.13",
+            "version": "1.11.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/Mail_Mime.git",
-                "reference": "cda56082cc1a3722d6929caa66abfe95b7406e12"
+                "reference": "4c8db5d9166293fe8b16b193f9921f2ee70efd46"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/Mail_Mime/zipball/cda56082cc1a3722d6929caa66abfe95b7406e12",
-                "reference": "cda56082cc1a3722d6929caa66abfe95b7406e12",
+                "url": "https://api.github.com/repos/pear/Mail_Mime/zipball/4c8db5d9166293fe8b16b193f9921f2ee70efd46",
+                "reference": "4c8db5d9166293fe8b16b193f9921f2ee70efd46",
                 "shasum": ""
             },
             "require": {
                 "pear/pear-core-minimal": "*",
                 "php": ">=5.2.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^4.8.35 || ^5.7.21 || ^6 || ^7 || ^9 || ^10 || ^11"
             },
             "type": "library",
             "autoload": {
@@ -1874,7 +1878,7 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=Mail_Mime",
                 "source": "https://github.com/pear/Mail_Mime"
             },
-            "time": "2026-08-08T07:08:35+00:00"
+            "time": "2026-11-26T19:07:56+00:00"
         },
         {
             "name": "pear/net_ldap2",
@@ -1924,25 +1928,26 @@
         },
         {
             "name": "pear/net_sieve",
-            "version": "1.4.8",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/Net_Sieve.git",
-                "reference": "345eb171c0b377e4f9f6fe9c6e532a76dfe2d754"
+                "reference": "803daf9573165ae69c3c0578ecd819cff3deeb16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/Net_Sieve/zipball/345eb171c0b377e4f9f6fe9c6e532a76dfe2d754",
-                "reference": "345eb171c0b377e4f9f6fe9c6e532a76dfe2d754",
+                "url": "https://api.github.com/repos/pear/Net_Sieve/zipball/803daf9573165ae69c3c0578ecd819cff3deeb16",
+                "reference": "803daf9573165ae69c3c0578ecd819cff3deeb16",
                 "shasum": ""
             },
             "require": {
-                "pear/net_socket": "~1.2",
-                "pear/pear-core-minimal": "~1.10",
-                "php": ">=5.6.0"
+                "pear/net_socket": "@stable",
+                "pear/pear-core-minimal": "@stable",
+                "php": ">=7.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^4.8.35 || ^5.7.21 || ^6 || ^7 || ^9 || ^10 || ^11"
+                "phpstan/phpstan": "^2.2.0",
+                "phpunit/phpunit": "^6 || ^7 || ^9 || ^10 || ^11"
             },
             "suggest": {
                 "pear/auth_sasl": "Install optionally via your project's composer.json"
@@ -1989,20 +1994,20 @@
                 "issues": "https://pear.php.net/bugs/search.php?cmd=display&package_name[]=Net_Sieve",
                 "source": "https://github.com/pear/Net_Sieve"
             },
-            "time": "2025-10-22T09:34:30+00:00"
+            "time": "2026-11-17T13:23:04+00:00"
         },
         {
             "name": "pear/net_smtp",
-            "version": "1.12.2",
+            "version": "1.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/Net_SMTP.git",
-                "reference": "76173b3ee542a683127ab5429612b6ea519db64d"
+                "reference": "d1bec8bac962dc5df6db6705edf5f8d344494c3e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/Net_SMTP/zipball/76173b3ee542a683127ab5429612b6ea519db64d",
-                "reference": "76173b3ee542a683127ab5429612b6ea519db64d",
+                "url": "https://api.github.com/repos/pear/Net_SMTP/zipball/d1bec8bac962dc5df6db6705edf5f8d344494c3e",
+                "reference": "d1bec8bac962dc5df6db6705edf5f8d344494c3e",
                 "shasum": ""
             },
             "require": {
@@ -2058,7 +2063,7 @@
                 "issues": "https://github.com/pear/Net_SMTP/issues",
                 "source": "https://github.com/pear/Net_SMTP"
             },
-            "time": "2026-01-04T22:03:47+00:00"
+            "time": "2026-12-16T23:39:05+00:00"
         },
         {
             "name": "pear/net_socket",
@@ -2115,7 +2120,6 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=Net_Socket",
                 "source": "https://github.com/pear/Net_Socket"
             },
-            "abandoned": true,
             "time": "2015-03-22T15:48:19+00:00"
         },
         {
@@ -2188,16 +2192,16 @@
         },
         {
             "name": "pear/pear-core-minimal",
-            "version": "v1.10.18",
+            "version": "v1.10.19",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/pear-core-minimal.git",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1"
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
+                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/76a4e650ca610b042ecfee523ef51390db89c0ca",
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca",
                 "shasum": ""
             },
             "require": {
@@ -2226,6 +2230,11 @@
                     "name": "Christian Weiske",
                     "email": "cweiske@php.net",
                     "role": "Lead"
+                },
+                {
+                    "name": "Chuck Burgess",
+                    "email": "ashnazg@php.net",
+                    "role": "Lead"
                 }
             ],
             "description": "Minimal set of PEAR core files to be used as composer dependency",
@@ -2233,7 +2242,7 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=PEAR",
                 "source": "https://github.com/pear/pear-core-minimal"
             },
-            "time": "2025-12-14T20:37:07+00:00"
+            "time": "2026-12-21T16:40:37+00:00"
         },
         {
             "name": "pear/pear_exception",
@@ -3247,16 +3256,16 @@
         },
         {
             "name": "symfony/deprecation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/deprecation-contracts.git",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d"
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/f3202fa1b5097b0af062dc978b32ecf63404e31d",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d",
+                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
                 "shasum": ""
             },
             "require": {
@@ -3269,7 +3278,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -3294,7 +3303,7 @@
             "description": "A generic function and convention to trigger deprecation notices",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -3314,7 +3323,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -3402,16 +3411,16 @@
         },
         {
             "name": "symfony/polyfill-php85",
-            "version": "v1.43.0",
+            "version": "v1.44.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php85.git",
-                "reference": "86a42cbcc07adc331481a5ab310a4024bfc227f6"
+                "reference": "94c794cb5ba51784bc259f11e9f128593297d8dc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php85/zipball/86a42cbcc07adc331481a5ab310a4024bfc227f6",
-                "reference": "86a42cbcc07adc331481a5ab310a4024bfc227f6",
+                "url": "https://api.github.com/repos/symfony/polyfill-php85/zipball/94c794cb5ba51784bc259f11e9f128593297d8dc",
+                "reference": "94c794cb5ba51784bc259f11e9f128593297d8dc",
                 "shasum": ""
             },
             "require": {
@@ -3458,7 +3467,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php85/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php85/tree/v1.44.0"
             },
             "funding": [
                 {
@@ -3478,7 +3487,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:46:47+00:00"
+            "time": "2026-10-30T15:20:09+00:00"
         }
     ],
     "packages-dev": [],
