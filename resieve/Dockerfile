@@ -1,4 +1,4 @@
-FROM rust:1-bookworm@sha256:114c7a4425406451c2866b6aafe69fe29b1b298832db1277d411ac73c82d04d6 AS builder
+FROM rust:1-bookworm@sha256:2c873f08f668851095c2df73442a1a3097ba696d5a3ad46b05b52b69cf6b2e19 AS builder
 
 WORKDIR /build
 
@@ -13,7 +13,7 @@ RUN cargo build --release --locked
 
 # resieve-watch (compose service): the watcher and resieve, which it runs
 # (also by hand: tools/resieve).
-FROM debian:bookworm-slim@sha256:7c7b2c966bc9ee8cedfeef67e0e279108992c77681fa595db4a9d65c06ccc587 AS watch
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c AS watch
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends python3 \
